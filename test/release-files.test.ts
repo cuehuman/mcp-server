@@ -21,3 +21,18 @@ test('server.json and package.json describe the same release', () => {
   // The Registry's limit.
   assert.ok(server.description.length <= 100, `description is ${server.description.length} characters`);
 });
+
+test('the README has no <placeholder> outside code', () => {
+  // GitHub and npm read `<your email address>` in plain text as an HTML tag and drop it, which
+  // leaves a sentence with a hole in it. Inside a code block or `inline code` it is shown.
+  const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  let inFence = false;
+  const dropped: string[] = [];
+  readme.split('\n').forEach((line, i) => {
+    if (line.startsWith('```')) { inFence = !inFence; return; }
+    if (inFence) return;
+    const text = line.replace(/`[^`]*`/g, '').replace(/<!--.*?-->/g, '');
+    if (/<[A-Za-z][^>]*>/.test(text)) dropped.push(`line ${i + 1}: ${line.trim().slice(0, 80)}`);
+  });
+  assert.deepEqual(dropped, []);
+});

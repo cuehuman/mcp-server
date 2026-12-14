@@ -120,7 +120,7 @@ Add the server to your Zed settings file:
 
 Ask the agent to read your CueHuman organization. It calls `cuehuman_get_organization`, and the answer names your organization and its plan.
 
-Then ask it to send you a decision and wait: "Ask me at <your email address> whether to deploy, and wait for my answer." It calls `cuehuman_create_request`, then `cuehuman_wait_for_request`. Answer from the link in the email, and the agent reads your answer.
+Then ask it to send you a decision and wait, with your own address in place of the example: "Ask me at jane@example.com whether to deploy, and wait for my answer." It calls `cuehuman_create_request`, then `cuehuman_wait_for_request`. Answer from the link in the email, and the agent reads your answer.
 
 ## Troubleshooting
 
@@ -137,7 +137,7 @@ Then ask it to send you a decision and wait: "Ask me at <your email address> whe
 
 ## Tools
 
-The table is written by `npm run generate:spec`. Each tool carries MCP annotations (read-only, destructive, open-world, idempotent), so that a host can decide what runs without asking. Each result has `structuredContent` with a `meta` block: the HTTP status, the retries made, whether a create returned an existing request, and the limits and quota left. A failed call returns an `isError` result with the API's `code` and `details`, whether sending it again can succeed, and a hint.
+Each tool carries MCP annotations (read-only, destructive, open-world, idempotent), so that a host can decide what runs without asking. Each result has `structuredContent` with a `meta` block: the HTTP status, the retries made, whether a create returned an existing request, and the limits and quota left. A failed call returns an `isError` result with the API's `code` and `details`, whether sending it again can succeed, and a hint.
 
 <!-- generated:tools:start -->
 | Tool | Title | What it does | Arguments | Hints |
