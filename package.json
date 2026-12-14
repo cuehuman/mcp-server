@@ -1,7 +1,7 @@
 {
   "name": "@cuehuman/mcp",
-  "version": "1.0.2",
-  "description": "MCP server for CueHuman: tools that let an AI agent ask a human for a decision, a file or form data and get the answer back.",
+  "version": "1.0.3",
+  "description": "Human-in-the-loop for AI agents: ask a human by email or SMS for a decision, a file or form data.",
   "license": "Apache-2.0",
   "homepage": "https://cuehuman.ai",
   "repository": {
@@ -39,7 +39,10 @@
     "cuehuman",
     "human-in-the-loop",
     "ai-agent",
-    "hitl"
+    "hitl",
+    "approval",
+    "email",
+    "sms"
   ],
   "author": "CueHuman",
   "dependencies": {

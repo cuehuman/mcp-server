@@ -18,6 +18,8 @@ test('server.json and package.json describe the same release', () => {
   assert.equal(server.packages.length, 1);
   assert.equal(server.packages[0].identifier, pkg.name);
   assert.equal(server.packages[0].version, pkg.version);
+  // One sentence describes the server on npm and in the Registry.
+  assert.equal(server.description, pkg.description);
   // The Registry's limit.
   assert.ok(server.description.length <= 100, `description is ${server.description.length} characters`);
 });

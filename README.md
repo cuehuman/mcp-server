@@ -1,11 +1,16 @@
 # @cuehuman/mcp
 
-The MCP server for [CueHuman](https://cuehuman.ai). It gives a coding agent the CueHuman API as tools: ask a human for a decision, a file or form data, wait for the answer, and manage the humans your organization holds. The tools are generated from the CueHuman OpenAPI description, so they match the API.
+<!-- generated:intro:start -->
+With one API call to CueHuman, your agents can request approvals, files, or data from humans (your customers, vendors, or teammates) via email or SMS. The human responds on a branded page with your name and logo, and your agent receives a verified, signed payload.
+<!-- generated:intro:end -->
+
+This is the MCP server for [CueHuman](https://cuehuman.ai). It gives any MCP host those calls as tools: ask a human, wait for the answer, and manage the humans your organization holds.
 
 ## Before you start
 
 - Node.js 20 or later.
 - An agent's API key from the Developer Portal. Each agent has two. Start with the `cue_test_` key: its requests are sent by email, to members of your organization only, and are free. The `cue_live_` key reaches any human.
+- Email works on every plan. SMS is an add-on on the Pro and Enterprise plans, for US numbers, and needs your organization's carrier registration, which CueHuman handles. See [Plans](https://cuehuman.ai/plans).
 
 ## Install
 

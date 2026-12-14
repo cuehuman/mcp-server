@@ -1,17 +1,19 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.cuehuman/mcp",
-  "description": "Ask a human for a decision, a file or form data from an AI agent, and get the answer back.",
+  "title": "CueHuman",
+  "description": "Human-in-the-loop for AI agents: ask a human by email or SMS for a decision, a file or form data.",
+  "websiteUrl": "https://cuehuman.ai",
   "repository": {
     "url": "https://github.com/cuehuman/mcp-server",
     "source": "github"
   },
-  "version": "1.0.2",
+  "version": "1.0.3",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@cuehuman/mcp",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "transport": {
         "type": "stdio"
       },
