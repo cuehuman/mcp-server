@@ -54,7 +54,7 @@ function assertSafeBaseUrl(raw: string): void {
 }
 
 /**
- * One host for both key modes (ADR 0066): the prefix is the key's MODE, never a
+ * One host for both key modes: the prefix is the key's MODE, never a
  * gateway. A cue_test_ key creates member-only, unbilled test requests on the same
  * API a cue_live_ key uses. Only CUEHUMAN_API_URL selects another host.
  */
