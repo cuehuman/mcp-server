@@ -1,6 +1,6 @@
 {
   "name": "@cuehuman/mcp",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Human-in-the-loop for AI agents: ask a human by email or SMS for a decision, a file or form data.",
   "license": "Apache-2.0",
   "homepage": "https://cuehuman.ai",
